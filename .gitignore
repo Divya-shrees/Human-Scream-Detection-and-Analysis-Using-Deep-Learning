@@ -1,0 +1,29 @@
+# Python virtual environment
+scream_detection_env/
+venv/
+env/
+.venv/
+
+# Large audio/test data
+external_audio/
+
+# Generated detection logs
+scream_detection_log.csv
+
+# Training history files
+*.pkl
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment/secrets
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
